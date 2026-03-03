@@ -1,0 +1,11 @@
+React (Vite)
+Build command: npm run build
+Publish directory: dist
+
+Create React App
+Build command: npm run build
+Publish directory: build
+
+Next.js
+Build command: npm run build
+Publish directory: .next (or use Netlify Next adapter)
